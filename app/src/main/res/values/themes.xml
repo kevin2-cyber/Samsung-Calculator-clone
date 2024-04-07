@@ -3,6 +3,9 @@
     <style name="Base.Theme.OneUICalculator" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorContainer">@color/green</item>
     </style>
 
     <style name="Theme.OneUICalculator" parent="Base.Theme.OneUICalculator" >
