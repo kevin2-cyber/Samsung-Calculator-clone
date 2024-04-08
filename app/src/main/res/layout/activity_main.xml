@@ -400,7 +400,7 @@
                 android:background="@drawable/equal_style"
                 android:textSize="25sp"
                 tools:ignore="HardcodedText,NestedWeights"
-                style="?attr/materialIconButtonStyle" />
+                style="?android:attr/buttonBarButtonStyle" />
 
 
         </LinearLayout>
